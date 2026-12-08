@@ -30,10 +30,16 @@ These journals likely have a scope that includes your own work.
 The second step is to discuss the impact factor of these journals, and your publication goals. The higher the impact factor, the more rigorous the reviews, and the lower the odds of being accepted.
 There are several tools online to use, and don't be afraid to lean on your mentors for suggestions.
 
+::: callout-note
+If you need help getting started with which journals or conferences to consider, you can try sharing a version of your abstract with a chatbot like Claude and telling it your timeline, goals, and other details to help explore your options. Just make sure you choose a GenAI model that can not steal your ideas when sharing any unpublished results, or consider giving it pseudo results and not your exact abstract. 
+:::
+
 ## Overview of Relevant LNN Conferences
 Choosing a conference can be exciting, as it's an opportunity to travel, network, and engage in leanring about science within your discipline.
 There are lots of different conference types, and it makes sense to choose a conference that aligns best with your research topic.
 Consider whether it's important to submit work to a conference that is indexed, and whether there are workshops associated with the conference that are also indexed.
+Some conferences require you to submit a full or short paper in order to be considered for acceptance. These are mostly ML-related conferences.
+Be careful and check well ahead of the deadlines what the submission requirements are, and determine whether you have enough results for an abstract or a full paper.
 
 ### Neuroimaging
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
@@ -59,6 +65,7 @@ Consider whether it's important to submit work to a conference that is indexed, 
 |[ICCV](https://iccv.thecvf.com/)/[ECCV](https://eccv.ecva.net/) | March  | Oct | X |Alternates each year||
 | [WACV](https://wacv.thecvf.com/)  | Round 1: July, Round 2: Sep |  March  | X |         |
 
+
 ### Machine learning
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
 |------------|-----------|------------|----------|----------|
@@ -67,6 +74,7 @@ Consider whether it's important to submit work to a conference that is indexed, 
 |[ICLR](https://iclr.cc/) | Sep       |     April    |   X       |          |
 |[AAAI](https://aaai.org/conference/aaai/) |   August     |    Feb/March      |   X    |          |
 
+
 ### Health Informatics
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
 |------------|-----------|------------|----------|----------|
@@ -74,12 +82,15 @@ Consider whether it's important to submit work to a conference that is indexed, 
 | [AMIA](https://amia.org/education-events) | March | Nov  |   X  |          |
 | [CHIL](https://chil.ahli.cc/)| Feb  | June  |          |          |
 
-### Fairness/Human Computer Interaction
+
+### AI, Fairness, Ethics, etc.
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
 |------------|-----------|------------|----------|----------|
 | [FACCT](https://facctconference.org/) | Jan |  June |  X   |          |
 | CHI |  Sept | April/May | X  |          |
 | EWAF |  March   |  June/July  |          |          |
+| AIES |  May   |  October  |  X   |     |
+
 
 ### NLP
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
@@ -89,9 +100,11 @@ Consider whether it's important to submit work to a conference that is indexed, 
 |  [EACL](https://eacl.org/conferences/) |  Oct  |   March  |  X  |          |
 |  [COLM](https://colmweb.org/) |  March   |   October  |          |          |
 
+
 ### Misc.
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
 |------------|-----------|------------|----------|----------|
+| [ECNP](https://www.ecnp.eu/) |  May  | October |   X   |  Neurosciece focused   |
 |    Let us know if you have one to add!        |           |            |          |          |
 |      TBA      |           |            |          |          |
 |        TBA    |           |            |          |          |
