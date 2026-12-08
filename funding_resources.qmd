@@ -1,14 +1,19 @@
 # Trainee Funding
 
 ## Postdoctoral funding opportunities
-- [DFF-International Postdoctoral Grant:](https://dff.dk/media/4vcadvik/uk_call_for_proposals_independent_research_2025.pdf)
+- [DDSA Postdoc Fellowship 2027:](https://ddsa.dk/)
+  Look for the call in 2027, 4 postdoc fellowship expected for the 2027 call.
+- [MSCA Postdoctoral Fellowships:](https://marie-sklodowska-curie-actions.ec.europa.eu/ctions/postdoctoral-fellowships)
+  Highly competitive, also highly prestigious 
+- [EMBO Fellowship:](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/eligibility/)
+- [Brainco Weiss Fellowship:](https://brancoweissfellowship.org/who-should-apply/)
+- [BRIDGE KU Fellowships:](https://bridge.ku.dk/)
 - [DFF-International Postdoctoral Grant:](https://dff.dk/en/managing-your-grant/previous-calls-and-guidelines/previous-calls-and-guidelines/expired-instruments/2026/november/dff-international-postdoctoral-grant-e26/)
 - [Carlsberg Internationalisation Fellowship:](https://www.carlsbergfondet.dk/en/applicant/internationalisation-fellowships/)
 - [Lundbeck Foundation Postdocs:](https://lundbeckfonden.com/apply-grants/lf-postdocs)
 - [Novo Nordisk Internationalisation Postdoctoral Grant:](https://novonordiskfonden.dk/grant/postdoc-fellowship-for-research-abroad-bioscience-and-basic-biomedicine)
 
 ## Travel funding
-- [Rigshospitalets Jubilæumsfond:](https://www.legatbogen.dk/rigshospitalets-jubilumsfond)
 - [Rigshospitalets Jubilæumsfond:](https://www.legatbogen.dk/rigshospitalets-jubilumsfond)
 - [Danish Data Science Academy](https://ddsa.dk/)
 - [Dagmar Marshalls Fund (CP specific)](https://www.marshallsfond.dk/)
