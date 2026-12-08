@@ -2,12 +2,17 @@
 
 ## Postdoctoral funding opportunities
 - [DFF-International Postdoctoral Grant:](https://dff.dk/media/4vcadvik/uk_call_for_proposals_independent_research_2025.pdf)
+- [DFF-International Postdoctoral Grant:](https://dff.dk/en/managing-your-grant/previous-calls-and-guidelines/previous-calls-and-guidelines/expired-instruments/2026/november/dff-international-postdoctoral-grant-e26/)
 - [Carlsberg Internationalisation Fellowship:](https://www.carlsbergfondet.dk/en/applicant/internationalisation-fellowships/)
 - [Lundbeck Foundation Postdocs:](https://lundbeckfonden.com/apply-grants/lf-postdocs)
+- [Novo Nordisk Internationalisation Postdoctoral Grant:](https://novonordiskfonden.dk/grant/postdoc-fellowship-for-research-abroad-bioscience-and-basic-biomedicine)
 
 ## Travel funding
 - [Rigshospitalets Jubilæumsfond:](https://www.legatbogen.dk/rigshospitalets-jubilumsfond)
+- [Rigshospitalets Jubilæumsfond:](https://www.legatbogen.dk/rigshospitalets-jubilumsfond)
+- [Danish Data Science Academy](https://ddsa.dk/)
+- [Dagmar Marshalls Fund (CP specific)](https://www.marshallsfond.dk/)
+- [GE Healthcare Medical Education](https://www.gehealthcare.com/en-us/about/medical-education-grants)
 
 ## PhD funding
-- [Danish Data Science Academy](https://ddsa.dk/)
 - [Danish Advanced Research Academy](https://www.daracademy.dk/)
