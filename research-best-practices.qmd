@@ -15,7 +15,7 @@ Here are some links to resources on good coding practices and project setup.
 -   Working remotely using [VScode](https://code.visualstudio.com/docs/remote/ssh-tutorial)
 -   Use [linters](https://code.visualstudio.com/docs/python/linting) to highlight semantic and stylistic issues with your code
 -   Use [formatters](https://code.visualstudio.com/docs/python/formatting) to automatically apply stylistic changes
--   Use [uv](https://docs.astral.sh/uv/) for management of Python versions, virtual environments, Python projects, and packages\
+-   Use [uv](https://docs.astral.sh/uv/) for management of Python versions, virtual environments, Python projects, and packages
 -   Use [cookiecutter](https://cookiecutter.readthedocs.io/en/latest/) to set up projects based on a template.
 -   Great books: Clean Code (Robert C. Martin), Naming Things (Tom Benner), Design Patterns: Elements of Reusable Object-Oriented Software (Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides)
 
@@ -39,7 +39,7 @@ uv tool install cookiecutter
 Initialize a new Python project using cookiecutter.
 There are many different templates available online.
 A simple one for Python projects could be `gh:RDoerfel/simple-cookiecutter` or `gh:patrickmineault/true-neutral-cookiecutter`.
-A more major one for complex projects could be `gh:CBS-HPC/replication_package`:
+A more mature one for complex projects could be `gh:CBS-HPC/replication_package`:
 
 In your root directory, run:
 
