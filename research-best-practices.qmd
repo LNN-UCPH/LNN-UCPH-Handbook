@@ -7,9 +7,9 @@ Here are some links to resources on good coding practices and project setup.
 
 ## Resources
 
--   [Better Code Better Science](https://poldrack.github.io/BetterCodeBetterScience/frontmatter.html) - Full guide on project setup, good coding practices, software testing
--   [The Good Research Code Handbook](https://goodresearch.dev/_static/book.pdf) - This handbook is for grad students, postdocs and PIs who do a lot of programming as part of their research.
--   [The Turing Way: Reproducible Research for Everyone](https://book.the-turing-way.org/reproducible-research/index.html) - Guide on reproducible research practices, including code organization and version control
+-   [Better Code Better Science](https://bettercode-book.org/) - Full guide on project setup, good coding practices, software testing
+-   [The Good Research Code Handbook](https://goodresearch.dev/) - This handbook is for grad students, postdocs and PIs who do a lot of programming as part of their research.
+-   [The Turing Way: Reproducible Research for Everyone](https://book.the-turing-way.org/reproducible-research/reproducible-research/) - Guide on reproducible research practices, including code organization and version control
 -   Use [git](https://git-scm.com/) and [GitHub](https://github.com/) for version control
 -   Use [Datalad](https://www.datalad.org/) for version control of datasets. Kind of like git for data.
 -   Working remotely using [VScode](https://code.visualstudio.com/docs/remote/ssh-tutorial)
@@ -21,7 +21,7 @@ Here are some links to resources on good coding practices and project setup.
 
 ## Guide for project setup:
 
-In general, it is recommended to read through the [Essential Tools and Techniques](https://poldrack.github.io/BetterCodeBetterScience/essential_tools_and_techniques.html) for an extensive guide on tools to use, and [Project Setup](https://poldrack.github.io/BetterCodeBetterScience/project_organization.html) for a more elaborate guide on how to set up projects.
+In general, it is recommended to read through the [Essential Tools and Techniques](https://bettercode-book.org/book-essential-tools-and-techniques.html) for an extensive guide on tools to use, and [Project Setup](https://bettercode-book.org/book-project-organization.html) for a more elaborate guide on how to set up projects.
 Following is a brief guide on how to set up a Python project using uv and cookiecutter.
 
 ### Step 1: Install basic tools
