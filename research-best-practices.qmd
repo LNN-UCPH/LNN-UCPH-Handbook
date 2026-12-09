@@ -39,9 +39,9 @@ uv tool install cookiecutter
 Initialize a new Python project using cookiecutter.
 There are many different templates available online.
 A simple one for Python projects could be `gh:RDoerfel/simple-cookiecutter` or `gh:patrickmineault/true-neutral-cookiecutter`.
-A more mature one for complex projects could be `gh:CBS-HPC/replication_package`:
+A more mature one for complex projects could be `gh:CBS-HPC/replication_package`.
 
-In your root directory, run:
+Wherever you want to create the project folder, run:
 
 ``` bash
 cookiecutter gh:RDoerfel/simple-cookiecutter
