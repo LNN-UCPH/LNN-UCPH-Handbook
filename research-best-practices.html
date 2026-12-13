@@ -426,23 +426,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="resources" class="level2">
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <ul>
-<li><a href="https://poldrack.github.io/BetterCodeBetterScience/frontmatter.html">Better Code Better Science</a> - Full guide on project setup, good coding practices, software testing</li>
-<li><a href="https://goodresearch.dev/_static/book.pdf">The Good Research Code Handbook</a> - This handbook is for grad students, postdocs and PIs who do a lot of programming as part of their research.</li>
-<li><a href="https://book.the-turing-way.org/reproducible-research/index.html">The Turing Way: Reproducible Research for Everyone</a> - Guide on reproducible research practices, including code organization and version control</li>
+<li><a href="https://bettercode-book.org/">Better Code Better Science</a> - Full guide on project setup, good coding practices, software testing</li>
+<li><a href="https://goodresearch.dev/">The Good Research Code Handbook</a> - This handbook is for grad students, postdocs and PIs who do a lot of programming as part of their research.</li>
+<li><a href="https://book.the-turing-way.org/reproducible-research/reproducible-research/">The Turing Way: Reproducible Research for Everyone</a> - Guide on reproducible research practices, including code organization and version control</li>
 <li>Use <a href="https://git-scm.com/">git</a> and <a href="https://github.com/">GitHub</a> for version control</li>
 <li>Use <a href="https://www.datalad.org/">Datalad</a> for version control of datasets. Kind of like git for data.</li>
 <li>Working remotely using <a href="https://code.visualstudio.com/docs/remote/ssh-tutorial">VScode</a></li>
 <li>Use <a href="https://code.visualstudio.com/docs/python/linting">linters</a> to highlight semantic and stylistic issues with your code</li>
 <li>Use <a href="https://code.visualstudio.com/docs/python/formatting">formatters</a> to automatically apply stylistic changes</li>
-<li>Use <a href="https://docs.astral.sh/uv/">uv</a> for management of Python versions, virtual environments, Python projects, and packages<br>
-</li>
+<li>Use <a href="https://docs.astral.sh/uv/">uv</a> for management of Python versions, virtual environments, Python projects, and packages</li>
 <li>Use <a href="https://cookiecutter.readthedocs.io/en/latest/">cookiecutter</a> to set up projects based on a template.</li>
 <li>Great books: Clean Code (Robert C. Martin), Naming Things (Tom Benner), Design Patterns: Elements of Reusable Object-Oriented Software (Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides)</li>
 </ul>
 </section>
 <section id="guide-for-project-setup" class="level2">
 <h2 class="anchored" data-anchor-id="guide-for-project-setup">Guide for project setup:</h2>
-<p>In general, it is recommended to read through the <a href="https://poldrack.github.io/BetterCodeBetterScience/essential_tools_and_techniques.html">Essential Tools and Techniques</a> for an extensive guide on tools to use, and <a href="https://poldrack.github.io/BetterCodeBetterScience/project_organization.html">Project Setup</a> for a more elaborate guide on how to set up projects. Following is a brief guide on how to set up a Python project using uv and cookiecutter.</p>
+<p>In general, it is recommended to read through the <a href="https://bettercode-book.org/book-essential-tools-and-techniques.html">Essential Tools and Techniques</a> for an extensive guide on tools to use, and <a href="https://bettercode-book.org/book-project-organization.html">Project Setup</a> for a more elaborate guide on how to set up projects. Following is a brief guide on how to set up a Python project using uv and cookiecutter.</p>
 <section id="step-1-install-basic-tools" class="level3">
 <h3 class="anchored" data-anchor-id="step-1-install-basic-tools">Step 1: Install basic tools</h3>
 <ol type="1">
@@ -454,8 +453,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="step-2-create-a-new-project" class="level3">
 <h3 class="anchored" data-anchor-id="step-2-create-a-new-project">Step 2: Create a new project</h3>
-<p>Initialize a new Python project using cookiecutter. There are many different templates available online. A simple one for Python projects could be <code>gh:RDoerfel/simple-cookiecutter</code> or <code>gh:patrickmineault/true-neutral-cookiecutter</code>. A more major one for complex projects could be <code>gh:CBS-HPC/replication_package</code>:</p>
-<p>In your root directory, run:</p>
+<p>Initialize a new Python project using cookiecutter. There are many different templates available online. A simple one for Python projects could be <code>gh:RDoerfel/simple-cookiecutter</code> or <code>gh:patrickmineault/true-neutral-cookiecutter</code>. A more mature one for complex projects could be <code>gh:CBS-HPC/replication_package</code>.</p>
+<p>Wherever you want to create the project folder, run:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">cookiecutter</span> gh:RDoerfel/simple-cookiecutter</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>This will prompt you to enter some information about your project, like the project name, author name, etc. After you have entered all the information, cookiecutter will create a new directory with the project structure based on the template. Once done, navigate into your new project directory:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> your_project_name</span>
