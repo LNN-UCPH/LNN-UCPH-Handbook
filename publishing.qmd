@@ -104,7 +104,7 @@ Be careful and check well ahead of the deadlines what the submission requirement
 ### Misc.
 | Conference | Sub. date | Conf. date | Indexed? | Comments |
 |------------|-----------|------------|----------|----------|
-| [ECNP](https://www.ecnp.eu/) |  May  | October |   X   |  Neurosciece focused   |
+| [ECNP](https://www.ecnp.eu/) |  May  | October |   X   |  Neuroscience focused   |
 |    Let us know if you have one to add!        |           |            |          |          |
 |      TBA      |           |            |          |          |
 |        TBA    |           |            |          |          |
